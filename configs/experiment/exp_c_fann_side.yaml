@@ -1,0 +1,13 @@
+experiment_id: exp_c_fann_side
+description: "Deep residual FANN with auxiliary side features (PRD Experiment C)"
+seed: 42
+window_length: 32
+
+data:
+  config: data/default.yaml
+
+model:
+  config: model/fann_side_feature.yaml
+
+train:
+  config: train/default.yaml

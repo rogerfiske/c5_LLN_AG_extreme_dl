@@ -1,0 +1,13 @@
+experiment_id: exp_a_w26
+description: "Shallow FANN with window_length=26 (Ablation 6 fine sweep)"
+seed: 42
+window_length: 26
+
+data:
+  config: data/default.yaml
+
+model:
+  config: model/fann_shallow.yaml
+
+train:
+  config: train/default.yaml

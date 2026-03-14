@@ -1,0 +1,4 @@
+family: fann
+variant: shallow
+hidden_sizes: [512, 256]
+dropout: 0.3

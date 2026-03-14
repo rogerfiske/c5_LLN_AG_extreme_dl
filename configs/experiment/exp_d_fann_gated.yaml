@@ -1,0 +1,13 @@
+experiment_id: exp_d_fann_gated
+description: "Gated wide-and-deep FANN with side features (PRD Experiment D)"
+seed: 42
+window_length: 32
+
+data:
+  config: data/default.yaml
+
+model:
+  config: model/fann_gated.yaml
+
+train:
+  config: train/default.yaml

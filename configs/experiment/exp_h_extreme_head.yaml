@@ -1,0 +1,13 @@
+experiment_id: exp_h_extreme_head
+description: "Extreme-aware calibration head on Transformer upstream (PRD Experiment H)"
+seed: 42
+window_length: 32
+
+data:
+  config: data/default.yaml
+
+model:
+  config: model/extreme_head.yaml
+
+train:
+  config: train/extreme_aware.yaml

@@ -1,0 +1,5 @@
+family: fann
+variant: gated
+hidden_sizes: [256]
+num_blocks: 4
+dropout: 0.3

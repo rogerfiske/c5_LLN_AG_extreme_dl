@@ -1,0 +1,13 @@
+experiment_id: exp_f_transformer
+description: "Transformer encoder on raw binary event history (PRD Experiment F)"
+seed: 42
+window_length: 32
+
+data:
+  config: data/default.yaml
+
+model:
+  config: model/transformer.yaml
+
+train:
+  config: train/default.yaml

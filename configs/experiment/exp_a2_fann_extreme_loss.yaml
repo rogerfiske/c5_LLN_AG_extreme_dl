@@ -1,0 +1,13 @@
+experiment_id: exp_a2_fann_extreme_loss
+description: "Shallow FANN with extreme-aware loss enabled (Ablation 3)"
+seed: 42
+window_length: 32
+
+data:
+  config: data/default.yaml
+
+model:
+  config: model/fann_shallow.yaml
+
+train:
+  config: train/extreme_aware.yaml

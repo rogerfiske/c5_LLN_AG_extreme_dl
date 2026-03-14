@@ -1,0 +1,5 @@
+family: fann
+variant: side_feature
+hidden_sizes: [384]
+num_blocks: 4
+dropout: 0.3

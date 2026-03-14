@@ -1,0 +1,22 @@
+# Run outputs — never commit
+artifacts/
+
+# Raw data — not distributed with repo
+data/raw/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+
+# Testing
+.pytest_cache/
+
+# IDE
+.vscode/
+*.swp
+*.swo

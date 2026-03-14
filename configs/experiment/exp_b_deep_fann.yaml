@@ -1,0 +1,13 @@
+experiment_id: exp_b_deep_fann
+description: "Deep residual FANN with 4 residual blocks (PRD Experiment B)"
+seed: 42
+window_length: 32
+
+data:
+  config: data/default.yaml
+
+model:
+  config: model/fann_deep_residual.yaml
+
+train:
+  config: train/default.yaml

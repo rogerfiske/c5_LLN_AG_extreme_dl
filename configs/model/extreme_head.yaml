@@ -1,0 +1,7 @@
+family: calibration
+variant: extreme_head
+hidden_sizes: [64]
+dropout: 0.3
+# Upstream model: best baseline (transformer)
+upstream_family: sequence
+upstream_variant: transformer

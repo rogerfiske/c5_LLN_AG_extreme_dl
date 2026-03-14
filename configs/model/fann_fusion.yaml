@@ -1,0 +1,6 @@
+family: fann
+variant: fusion
+hidden_sizes: [128, 64]
+upstream_experiments:
+  - exp_a_fann_baseline
+  - exp_f_transformer

@@ -1,0 +1,13 @@
+experiment_id: exp_g_fusion
+description: "Tail fusion FANN combining best FANN + Transformer logits (PRD Experiment G)"
+seed: 42
+window_length: 32
+
+data:
+  config: data/default.yaml
+
+model:
+  config: model/fann_fusion.yaml
+
+train:
+  config: train/default.yaml

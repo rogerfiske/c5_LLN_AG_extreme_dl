@@ -1,0 +1,7 @@
+family: sequence
+variant: transformer
+model_dim: 64
+num_heads: 4
+num_blocks: 4
+ff_dim: 256
+dropout: 0.3

@@ -1,0 +1,13 @@
+experiment_id: exp_a_fann_baseline
+description: "Shallow FANN on flattened rolling windows (PRD Experiment A)"
+seed: 42
+window_length: 32
+
+data:
+  config: data/default.yaml
+
+model:
+  config: model/fann_shallow.yaml
+
+train:
+  config: train/default.yaml

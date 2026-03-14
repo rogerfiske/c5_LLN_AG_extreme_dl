@@ -1,0 +1,6 @@
+family: sequence
+variant: tcn
+channel_sizes: [64, 64, 64, 64, 64]
+kernel_size: 3
+dilations: [1, 2, 4, 8, 16]
+dropout: 0.3

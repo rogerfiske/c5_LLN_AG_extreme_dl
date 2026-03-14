@@ -1,0 +1,13 @@
+experiment_id: exp_e_tcn
+description: "TCN on raw binary event history (PRD Experiment E)"
+seed: 42
+window_length: 32
+
+data:
+  config: data/default.yaml
+
+model:
+  config: model/tcn.yaml
+
+train:
+  config: train/default.yaml
